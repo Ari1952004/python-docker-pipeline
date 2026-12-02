@@ -74,3 +74,16 @@ Run the container:
 Pipeline execution started...
 
 Pipeline execution completed successfully!
+
+## Team Responsibilities
+## The project responsibilities have been distributed among the following team members:
+
+Nitin Pawar: Data Loader and Data Checks
+
+Ariharapandi M: Dashboard Development
+
+Shikha Gupta: Data Warehouse and Measures
+
+Rashmi: Report Generation
+
+All team members have agreed upon their respective responsibilities.
