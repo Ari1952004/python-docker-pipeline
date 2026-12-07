@@ -17,3 +17,10 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Pytest cache
+.pytest_cache/
