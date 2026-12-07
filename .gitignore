@@ -24,3 +24,12 @@ Thumbs.db
 
 # Pytest cache
 .pytest_cache/
+# Local source data
+/Loaded 12 moths of data/data/
+
+# Local backup files
+/Loaded 12 moths of data/load_data_backup_before_rejects.py
+/reject_validator_backup.py
+
+# Generated run logs
+/Loaded 12 moths of data/logs/
