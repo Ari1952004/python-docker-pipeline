@@ -33,3 +33,6 @@ Thumbs.db
 
 # Generated run logs
 /Loaded 12 moths of data/logs/
+
+# Local monthly source data
+/data/
